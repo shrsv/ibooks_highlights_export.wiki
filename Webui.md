@@ -3,14 +3,18 @@
 The exporter needs a UI. Mainly because there are
 so many options that I can offer and make the tool
 extremely useful. If I put it all in just the terminal
-version it becomes hard to use for two reasons. One,
-it is difficult to discover features in a command line
-program. Two, during export, which is not a frequently
-used task, the user really is not interested in learning
-new stuff -- he just wants to get it done with. Hence
-the webui. (I had planned to make a GUI app, but then
+version it becomes hard to use for two reasons. 
+
+1. It is difficult to discover features in a command line
+program. 
+2. During export, which is not a frequently used task, 
+the user really is not interested in learning
+new stuff -- he just wants to get it done with. 
+
+Hence, to increase discoverability and decrease learning curve,
+I will design the webui. (I had planned to make a GUI app, but then
 changed my mind because XCode download was taking too
-long).
+long.)
 
 Of course, if the user wants just a super quick complete 
 export, he can still run:
