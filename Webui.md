@@ -23,7 +23,7 @@ export, he can still run:
 
 ... and then collect his quotes from `output.html.`
 
-But what his requirements are more refined than that,
+But if his requirements are more refined than that,
 then he can use the Webui.
 
 ## Rules
