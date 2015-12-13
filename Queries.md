@@ -1,5 +1,3 @@
-# Queries
-
 The two database files of concern are:
 
 **FILE1:** 
